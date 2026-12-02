@@ -1,15 +1,15 @@
 /* Student Council · Surawittayakarn — dark / lime theme (inspired by Brightminds Innova) */
 :root {
-  --bg: #ffffffff;
-  --bg-2: #1f0909;
+  --bg: #030812;
+  --bg-2: #07111f;
   --surface: #0b1829;
   --surface-2: #112238;
-  --lime: #7daaff;
+  --lime: #3fb8ff;
   --lime-dark: #1f94e0;
   --purple: #2f6bff;
   --purple-soft: #0f2a66;
-  --text: #800020;
-  --text-soft: #800020;
+  --text: #f4f4f8;
+  --text-soft: #c4c4d2;
   --muted: #8e8ea6;
   --line: rgba(255,255,255,.12);
   --school-green: #26a885;
@@ -412,7 +412,7 @@ main::before { content: ""; position: absolute; left: 0; right: 0; top: 0; heigh
 .footer-brand .brand-crest { width: 42px; height: 42px; flex-basis: 42px; }
 .campaign-hero { position: relative; isolation: isolate; overflow: hidden; border-radius: 28px; padding: clamp(18px, 4vw, 48px); }
 .campaign-hero > .hero-copy, .campaign-hero > .hero-visual { position: relative; z-index: 2; }
-.hero-background-layer { position: absolute; inset: 0; z-index: 0; background-color: var(--bg-2); background-image: url("suravision-home-background.webp"); background-position: center; background-size: cover; opacity: 1; pointer-events: none; }
+.hero-background-layer { position: absolute; inset: 0; z-index: 0; background-color: var(--bg-2); background-image: url("suravision-home-background.jpg"); background-position: center; background-size: cover; opacity: 1; pointer-events: none; }
 .campaign-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, rgba(3,8,18,.94) 0%, rgba(3,8,18,.78) 48%, rgba(3,8,18,.28) 100%); }
 .campaign-hero .campaign-visual { background: rgba(63,184,255,.48); backdrop-filter: blur(3px); }
 .campaign-slogan { max-width: 550px; margin: 14px 0 16px; color: #fff; font-size: clamp(15px, 1.8vw, 20px); font-weight: 700; line-height: 1.9; text-wrap: pretty; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
