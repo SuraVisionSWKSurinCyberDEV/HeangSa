@@ -1,15 +1,15 @@
 /* Student Council · Surawittayakarn — dark / lime theme (inspired by Brightminds Innova) */
 :root {
-  --bg: #030812;
-  --bg-2: #07111f;
+  --bg: #ffffffff;
+  --bg-2: #1f0909;
   --surface: #0b1829;
   --surface-2: #112238;
-  --lime: #3fb8ff;
+  --lime: #7daaff;
   --lime-dark: #1f94e0;
   --purple: #2f6bff;
   --purple-soft: #0f2a66;
-  --text: #f4f4f8;
-  --text-soft: #c4c4d2;
+  --text: #800020;
+  --text-soft: #800020;
   --muted: #8e8ea6;
   --line: rgba(255,255,255,.12);
   --school-green: #26a885;
